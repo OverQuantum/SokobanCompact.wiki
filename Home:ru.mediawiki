@@ -1,0 +1,77 @@
+== SokobanCompact ==
+
+Бесплатная логическая игра типа Sokoban для Windows Mobile 6 и совместимых.
+
+Суть игры: необходимо расставить ящики по обозначенным местам, ящики можно только толкать и только по одному за раз.
+(см. также <a href="http://ru.wikipedia.org/wiki/Sokoban">http://ru.wikipedia.org/wiki/Sokoban</a>)
+
+Возможности SokobanCompact:
+* Удобное управление с помощью стилуса/тачскрина - перемещение по уровню за 1 клик, перетаскивание ящика - за 2 клика
+* Управление клавишами
+* Масштабирование и прокрутка - можно играть на больших уровнях с нормальным масштабом
+* Автоматическое масштабирование уровня по полезным клеткам (отключаемо)
+* Отмена сделанных ходов и возврат - Undo/Redo
+* Сохранение и загрузка позиций - можно сохранить незавершённое положение
+* Индикация запрещённых клеток - куда нельзя ставить ящики (иначе ящик нельзя будет передвинуть ни на одну цель; отключаемо)
+* Индикация, что игра зашла в тупик (т.е. что уровень не может быть решён из текущего состояния)
+* Анимация движения по уровню и воспроизведение решения (отключаемо)
+* Подсчёт статистики игры - количество шагов, толканий, смен ящика и т.д.
+* Учёт пройденных уровней и сохранение решений каждого уровня
+* Добавление уровней - в комплекте с игрой идёт 31 набор (в сумме около 1800 уровней), новые наборы могут быть добавлены в дальнейшем (поддерживается текстовый формат)
+* Изменяемая графика (скины) - поддерживаются пользовательские скины в формате bmp и их наборы
+* Поддержка уровней с неравным количеством ящиков и целей
+
+<img src="http://img90.imageshack.us/img90/2467/soko1classiclev1.png" title="Classic, level 1">&nbsp;<img src="http://img832.imageshack.us/img832/4031/soko2dnylev1inprogress.png" title="Dimitri n Yorick, level 1 in progress">&nbsp;<img src="http://img713.imageshack.us/img713/8990/soko3kurtanlev2almostfi.png" title="Kurtan, level 2 almost finished">&nbsp;<img src="http://img844.imageshack.us/img844/7664/soko5unequallev5bmt.png" title="Unequal boxes and goals">&nbsp;<img src="http://img716.imageshack.us/img716/9610/soko4sasq6lev48fullscre.png" title="Sasquatch IV, level 48, zoom, landscape orientation, fullscreen">
+
+<b>Что может показаться недостатками:</b>
+* Нет инсталлятора, zip-архив необходимо вручную распаковать и загрузить в устройство
+* Интерфейс на английском языке
+* Рассчёт запрещённых клеток может быть довольно долгим для больших уровней (например, на Sasquatch6, 50й уровень - 35х35 клеток)
+* Игра разработана в основном для QVGA (240x320), однако работает и при других разрешениях экрана
+
+Требования:
+* Windows Mobile 6.0 или совместимая (возможно, будет работать на Windows Mobile 5.0)
+* .NET Compact Framework 2.0
+Работает на ПК (под Windows XP и т.п.), но графика при этом отображается не совсем корректно.
+
+Лицензия: GPV v3
+
+Copyright © 2008-2013 OverQuantum
+
+<b>Скачать SokobanCompact v0.7.4784.2267 (2013.02.05):</b>
+* <a href="http://ge.tt/3SOHpcB/v/1?c">SokobanCompact_v07_4784_2267.zip на ge.tt</a>
+MD5 zip-архива: 320c97a2a5b19100b575bd10e76b5066
+SHA1 zip-архива: a38ee54cc4c97ac25eeec8fab229f17bd0f8948f
+
+Что нового в версии 0.7
+* Автосохранение позиции и автозагрузка её
+* Улучшена индикация тупиков
+* Лог всех действий игрока (для рассчёта любой статистки)
+* Мелкие улучшения по работе с наборами уровней
+(см. также changelog.txt)
+
+<a href="https://docs.google.com/leaf?id=0B8R4C9FvY8pXYTNiNmVjMWUtZjJjYS00YWU2LTk5MDItMTE0ZDk3MDdlNTUy&amp;hl=en">Каталог в Google Docs (дистрибутивы, скриншоты, описания, changelog)</a>
+
+
+Обсуждение:
+* <a href="http://3ppc.net/forum/showthread.php?t=12074">На форуме 3PPC.NET</a>
+* <a href="http://4pda.ru/forum/index.php?showtopic=111823">На форуме 4PDA.ru</a>
+
+SokobanCompact <a href="http://overquantum.livejournal.com/tag/sokobancompact">в моём блоге</a>
+
+Известные аналоги для Windows Mobile:
+* <a href="http://www.high-speed-software.com/sokosave/">SokoSave</a> (нет ручного масштабирования, не показывает запрещённые клетки)
+* <a href="http://www.pocket-sokoban.com/index/">PocketSokoban</a> (платный, перетаскивание ящика за 2 клика только на небольшие расстояния)
+* <a href="http://www.resco.net/pocketpc/sokoban/">Resco Sokoban</a> (нет управления с помощью стилуса)
+
+Задача решения уровней Sokoban относится к классам сложности NP-трудных (NP-hard) и PSPACE-полных (PSPACE-complete). (см. также <a href="http://en.wikipedia.org/wiki/Sokoban#Scientific_research_on_Sokoban">http://en.wikipedia.org/wiki/Sokoban#Scientific_research_on_Sokoban</a>)
+
+--
+
+Sokoban Copyright © 1982 by THINKING RABBIT Inc. JAPAN.
+
+Levelset copyrights belong to their respective owners.
+See copyright info for levels and levelsets.
+
+Background images are from www.colourlovers.com
+used under Attribution-Noncommercial-Share Alike Creative Commons License.
