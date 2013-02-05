@@ -71,8 +71,8 @@ SokobanCompact <a href="http://overquantum.livejournal.com/tag/sokobancompact">i
 
 Known analogues for Windows Mobile:
 * <a href="http://www.high-speed-software.com/sokosave/">SokoSave</a> (no manual zoom, no deadlocks)
-* <a href="http://www.pocket-sokoban.com/index/">PocketSokoban</a> (not free, autopushing for limited distances)
-* <a href="http://www.resco.net/pocketpc/sokoban/">Resco Sokoban</a> (no stylus controls)
+* <a href="http://www.not-big-deal.com/product.php?product_id=9">PocketSokoban</a> (not free, autopushing for limited distances)
+* <a href="http://www.resco.net/ppc/sokoban/default.asp">Resco Sokoban</a> (no stylus controls)
 
 The problem of solving Sokoban puzzles has been proven to be NP-hard and PSPACE-complete.
 (see also http://en.wikipedia.org/wiki/Sokoban#Scientific_research_on_Sokoban )
