@@ -1,4 +1,8 @@
+[[Home:ru|Русская версия]]
+
 == SokobanCompact ==
+
+=== Overview ===
 
 Open source logical game of the Sokoban type for Windows Mobile 6 and compatibles.
 
@@ -8,7 +12,7 @@ Game objective is to move boxes to designated locations, boxes can only be pushe
 Features of SokobanCompact:
 * Convenient control by stylus/touchscreen - move around a level by 1 click, pushing boxes by 2 clicks
 * Control by buttons is also available
-* Zoom and scroll - you can solve large levels with normal zoom
+* Zoom and scroll - you can solve large levels with detailed zoom
 * Autozoom only for useful squares of level
 * Unlimited undo and redo
 * Saving and loading positions
@@ -20,6 +24,7 @@ Features of SokobanCompact:
 * New levels can be added - game contains 31 levelsets (totally about 1800 levels), new levelsets can be loaded in future (supported text format)
 * New skins can be added - supported skins in bmp format and skin sets
 * Supported levels with unequal number of boxes and goals
+* Log all player actions (for future statistics)
 
 <img src="http://img90.imageshack.us/img90/2467/soko1classiclev1.png" title="Classic, level 1">&nbsp;<img src="http://img832.imageshack.us/img832/4031/soko2dnylev1inprogress.png" title="Dimitri n Yorick, level 1 in progress">&nbsp;<img src="http://img713.imageshack.us/img713/8990/soko3kurtanlev2almostfi.png" title="Kurtan, level 2 almost finished">&nbsp;<img src="http://img844.imageshack.us/img844/7664/soko5unequallev5bmt.png" title="Unequal boxes and goals">&nbsp;<img src="http://img716.imageshack.us/img716/9610/soko4sasq6lev48fullscre.png" title="Sasquatch IV, level 48, zoom, landscape orientation, fullscreen">
 
@@ -35,6 +40,21 @@ Also works on PC (Windows XP and so on), but graphics is affected
 
 License: GPV v3
 
+Copyright © 2008-2013 OverQuantum
+
+=== Download ===
+
+<b>Download SokobanCompact v0.7.4784.2267 (2013.02.05):</b>
+* <a href="http://ge.tt/3SOHpcB/v/1?c">SokobanCompact_v07_4784_2267.zip on ge.tt</a>
+MD5 of zip-archive: 320c97a2a5b19100b575bd10e76b5066
+SHA1 of zip-archive: a38ee54cc4c97ac25eeec8fab229f17bd0f8948f
+
+Changes in version 0.7:
+* Added action logging
+* Autosave position on exit and autoload it
+* Improved deadlock calculation
+* Few improvements of levelsets handling
+
 Binary releases, including previous versions, are available in <a href="https://docs.google.com/folder/d/0B8R4C9FvY8pXYTNiNmVjMWUtZjJjYS00YWU2LTk5MDItMTE0ZDk3MDdlNTUy/edit">google.docs</a> 
 
 Discussion (on Russian):
@@ -43,12 +63,16 @@ Discussion (on Russian):
 
 SokobanCompact <a href="http://overquantum.livejournal.com/tag/sokobancompact">in my blog</a>
 
-Know analogues for Windows Mobile:
-* SokoSave (no manual zoom, no deadlocks)
-* PocketSokoban (not free, autopushing for limited distances)
-* Resco Sokoban (no stylus controls)
+=== Known issues ===
 
-Scientific complexity of Sokoban:
+* 2013.05.02, v0.7.4784.2267 Turning on "Log all actions" from Settings results in a crash. One could turn on logging by manual editing Sokoban.cfg (set LogActions = True)
+
+=== Other ===
+
+Known analogues for Windows Mobile:
+* <a href="http://www.high-speed-software.com/sokosave/">SokoSave</a> (no manual zoom, no deadlocks)
+* <a href="http://www.pocket-sokoban.com/index/">PocketSokoban</a> (not free, autopushing for limited distances)
+* <a href="http://www.resco.net/pocketpc/sokoban/">Resco Sokoban</a> (no stylus controls)
 
 The problem of solving Sokoban puzzles has been proven to be NP-hard and PSPACE-complete.
 (see also http://en.wikipedia.org/wiki/Sokoban#Scientific_research_on_Sokoban )
