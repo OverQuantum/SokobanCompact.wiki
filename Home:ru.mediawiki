@@ -73,8 +73,8 @@ SokobanCompact <a href="http://overquantum.livejournal.com/tag/sokobancompact">�
 
 Известные аналоги для Windows Mobile:
 * <a href="http://www.high-speed-software.com/sokosave/">SokoSave</a> (нет ручного масштабирования, не показывает запрещённые клетки)
-* <a href="http://www.pocket-sokoban.com/index/">PocketSokoban</a> (платный, перетаскивание ящика за 2 клика только на небольшие расстояния)
-* <a href="http://www.resco.net/pocketpc/sokoban/">Resco Sokoban</a> (нет управления с помощью стилуса)
+* <a href="http://www.not-big-deal.com/product.php?product_id=9">PocketSokoban</a> (платный, перетаскивание ящика за 2 клика только на небольшие расстояния)
+* <a href="http://www.resco.net/ppc/sokoban/default.asp">Resco Sokoban</a> (нет управления с помощью стилуса)
 
 Задача решения уровней Sokoban относится к классам сложности NP-трудных (NP-hard) и PSPACE-полных (PSPACE-complete). (см. также <a href="http://en.wikipedia.org/wiki/Sokoban#Scientific_research_on_Sokoban">http://en.wikipedia.org/wiki/Sokoban#Scientific_research_on_Sokoban</a>)
 
