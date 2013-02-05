@@ -1,0 +1,106 @@
+Text file _unequal.txt - used for testing unequal number of boxes and goals in levels
+
+<pre>
+Name: Test unequal boxes and goals
+Author: OverQuantum
+Copyright: Free
+
+#######
+#     #
+#     #
+# $.$ #
+#     #
+#  @  #
+#######
+Title: 2 boxes, 1 goal
+
+#######
+#     #
+#     #
+# .$. #
+#     #
+#  @  #
+#######
+Title: 1 boxes, 2 goals
+
+#######
+#     #
+#  .  #
+# .$. #
+#  .  #
+#  @  #
+#######
+Title: 1 box, 4 goals
+
+#######
+#     #
+# $.$ #
+#  .  #
+# $.$ #
+#  @  #
+#######
+Title: 4 boxes, 3 goals
+
+#######
+#     #
+# .$. #
+#  $  #
+# .$. #
+#  @  #
+#######
+Title: 3 boxes, 4 goals
+
+########
+#  $   #
+# .$.  #
+# $ $  #
+# .$.  #
+#  @   #
+########
+Title: 4 boxes + 1 locked, 4 goal
+
+##############
+#      #     #
+# .$.  # $ $ #
+# $ $  #     #
+# .$.  # $ $ #
+#  @   #     #
+##############
+Title: 4 boxes + 4 unreach, 4 goals
+
+##############
+#      #     #
+# .$.  # . . #
+# $ $  #     #
+# .$.  # . . #
+#  @   #     #
+##############
+Title: 4 boxes, 4 goals + 4 unreach
+
+########
+#      #
+# * *  #
+#  $   #
+# * *  #
+#  @   #
+########
+Title: presolved, 5 boxes, 4 goals
+
+########
+#      #
+# * *  #
+#  .   #
+# * *  #
+#  @   #
+########
+Title: presolved, 4 boxes, 5 goals
+
+###############
+#      #      #
+# .$.  # .$.  #
+# $ $  # $ $  #
+# .$.  # .$.  #
+#  @   #      #
+###############
+Title: unsolvable 4+4/4+4
+</pre>
