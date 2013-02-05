@@ -1,5 +1,7 @@
 Text file _unequal.txt - used for testing unequal number of boxes and goals in levels
 
+Not present in releases
+
 <pre>
 Name: Test unequal boxes and goals
 Author: OverQuantum
