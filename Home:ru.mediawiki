@@ -1,3 +1,5 @@
+[[Home|English version]]
+
 == SokobanCompact ==
 
 === Описание ===
