@@ -58,12 +58,6 @@ Changes in version 0.7:
 
 Binary releases, including previous versions, are available in <a href="https://docs.google.com/folder/d/0B8R4C9FvY8pXYTNiNmVjMWUtZjJjYS00YWU2LTk5MDItMTE0ZDk3MDdlNTUy/edit">google.docs</a> 
 
-Discussion (on Russian):
-* On 3PPC.NET forum : http://3ppc.net/forum/showthread.php?t=12074
-* On 4PDA.ru forum : http://4pda.ru/forum/index.php?showtopic=111823
-
-SokobanCompact <a href="http://overquantum.livejournal.com/tag/sokobancompact">in my blog</a>
-
 === Bonus pack ===
 
 BonusPack #1 contains additional levels and background images
@@ -81,6 +75,11 @@ SHA1 of zip-archive: e1169bb73de00f644fe82126f845a7aed756fe24
 === Known issues ===
 
 * 2013.05.02, v0.7.4784.2267 Turning on "Log all actions" from Settings results in a crash. One could turn on logging by manual editing Sokoban.cfg (set LogActions = True)
+
+=== Discussion ===
+* <a href="http://overquantum.livejournal.com/tag/sokobancompact">In my blog on livejournal</a> (English or Russian)
+* On 3PPC.NET forum : http://3ppc.net/forum/showthread.php?t=12074 (on Russian)
+* On 4PDA.ru forum : http://4pda.ru/forum/index.php?showtopic=111823 (on Russian)
 
 === Other ===
 
