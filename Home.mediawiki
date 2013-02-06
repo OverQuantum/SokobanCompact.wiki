@@ -47,6 +47,7 @@ Copyright © 2008-2013 OverQuantum
 <b>Download SokobanCompact v0.7.4784.2267 (2013.02.05):</b>
 * <a href="http://ge.tt/3SOHpcB/v/1?c">SokobanCompact_v07_4784_2267.zip on ge.tt</a>
 MD5 of zip-archive: 320c97a2a5b19100b575bd10e76b5066
+
 SHA1 of zip-archive: a38ee54cc4c97ac25eeec8fab229f17bd0f8948f
 
 Changes in version 0.7:
@@ -62,6 +63,20 @@ Discussion (on Russian):
 * On 4PDA.ru forum : http://4pda.ru/forum/index.php?showtopic=111823
 
 SokobanCompact <a href="http://overquantum.livejournal.com/tag/sokobancompact">in my blog</a>
+
+=== Bonus pack ===
+
+BonusPack #1 contains additional levels and background images
+* 6371 level in 117 levelsets (+ 2 tutorials + [[unequal]] demo)
+* 58 background images
+
+Folders from bonus pack should completely replace folders from SokobanCompact v0.7 (see readme_bonus1.txt for details)
+
+Download BonusPack1 (2013.02.07):
+* <a href="http://ge.tt/3SOHpcB/v/2?c">SokobanCompact_bonus1.zip on ge.tt</a>
+MD5 of zip-archive: b941d173820913aa1497beabb4639098
+
+SHA1 of zip-archive: e1169bb73de00f644fe82126f845a7aed756fe24
 
 === Known issues ===
 
