@@ -26,7 +26,7 @@
 * Поддержка уровней с неравным количеством ящиков и целей
 * Запись всех действий игрока (для рассчёта статистики любой сложности; отключаемо)
 
-<img src="http://img90.imageshack.us/img90/2467/soko1classiclev1.png" title="Classic, level 1">&nbsp;<img src="http://img832.imageshack.us/img832/4031/soko2dnylev1inprogress.png" title="Dimitri n Yorick, level 1 in progress">&nbsp;<img src="http://img713.imageshack.us/img713/8990/soko3kurtanlev2almostfi.png" title="Kurtan, level 2 почти решён">&nbsp;<img src="http://img844.imageshack.us/img844/7664/soko5unequallev5bmt.png" title="Неравное число ящиков и целей">&nbsp;<img src="http://img716.imageshack.us/img716/9610/soko4sasq6lev48fullscre.png" title="Sasquatch IV, level 48, крупный масштаб, полный экран">
+<img src="http://img90.imageshack.us/img90/2467/soko1classiclev1.png" title="Classic, level 1">&nbsp;<img src="http://img832.imageshack.us/img832/4031/soko2dnylev1inprogress.png" title="Dimitri n Yorick, level 1 in progress">&nbsp;<img src="http://img713.imageshack.us/img713/8990/soko3kurtanlev2almostfi.png" title="Kurtan, level 2 almost finished">&nbsp;<img src="http://img844.imageshack.us/img844/7664/soko5unequallev5bmt.png" title="Unequal boxes and goals">&nbsp;<img src="http://img716.imageshack.us/img716/9610/soko4sasq6lev48fullscre.png" title="Sasquatch IV, level 48, zoom, landscape orientation, fullscreen">
 
 <b>Что может показаться недостатками:</b>
 * Нет инсталлятора, zip-архив необходимо вручную распаковать и загрузить в устройство
@@ -78,9 +78,10 @@ SHA1 zip-архива: e1169bb73de00f644fe82126f845a7aed756fe24
 * 2013.05.02, v0.7.4784.2267 Включение записи всех действий игрока (Log all actions) из настроек приводит к падению. Включить можно вручную, редактированием Sokoban.cfg (задать LogActions = True)
 
 === Обсуждение ===
-* <a href="http://overquantum.livejournal.com/tag/sokobancompact">В моём блоге</a>
 * <a href="http://3ppc.net/forum/showthread.php?t=12074">На форуме 3PPC.NET</a>
 * <a href="http://4pda.ru/forum/index.php?showtopic=111823">На форуме 4PDA.ru</a>
+
+SokobanCompact <a href="http://overquantum.livejournal.com/tag/sokobancompact">в моём блоге</a>
 
 === Прочее ===
 
