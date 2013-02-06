@@ -59,6 +59,20 @@ SHA1 zip-архива: a38ee54cc4c97ac25eeec8fab229f17bd0f8948f
 
 <a href="https://docs.google.com/leaf?id=0B8R4C9FvY8pXYTNiNmVjMWUtZjJjYS00YWU2LTk5MDItMTE0ZDk3MDdlNTUy&amp;hl=en">Каталог в Google Docs (дистрибутивы, скриншоты, описания, changelog)</a>
 
+=== Bonus pack ===
+
+BonusPack #1 содержит дополнительные уровни и изображения для фона
+* 6371 уровень в 117 наборах (+ 2 обучающих набора + [[unequal]] демо)
+* 58 изображений для фона
+
+Каталоги из bonus pack должны полностью заменить каталоги SokobanCompact v0.7 (см. readme_bonus1.txt)
+
+Скачать BonusPack1 (2013.02.07):
+* <a href="http://ge.tt/3SOHpcB/v/2?c">SokobanCompact_bonus1.zip на ge.tt</a>
+MD5 zip-архива: b941d173820913aa1497beabb4639098
+
+SHA1 zip-архива: e1169bb73de00f644fe82126f845a7aed756fe24
+
 === Известные проблемы ===
 
 * 2013.05.02, v0.7.4784.2267 Включение записи всех действий игрока (Log all actions) из настроек приводит к падению. Включить можно вручную, редактированием Sokoban.cfg (задать LogActions = True)
