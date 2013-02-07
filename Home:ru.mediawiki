@@ -65,6 +65,8 @@ BonusPack #1 содержит дополнительные уровни и из�
 * 6371 уровень в 117 наборах (+ 2 обучающих набора + [[unequal]] демо)
 * 58 изображений для фона
 
+<img src="http://img163.imageshack.us/img163/3842/soko6sasq9level45.png" title="Sasquatch IX, level 45">
+
 Каталоги из bonus pack должны полностью заменить каталоги SokobanCompact v0.7 (см. readme_bonus1.txt)
 
 Скачать BonusPack1 (2013.02.07):
