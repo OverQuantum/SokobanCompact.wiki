@@ -64,6 +64,8 @@ BonusPack #1 contains additional levels and background images
 * 6371 level in 117 levelsets (+ 2 tutorials + [[unequal]] demo)
 * 58 background images
 
+<img src="http://img163.imageshack.us/img163/3842/soko6sasq9level45.png" title="Sasquatch IX, level 45">
+
 Folders from bonus pack should completely replace folders from SokobanCompact v0.7 (see readme_bonus1.txt for details)
 
 Download BonusPack1 (2013.02.07):
