@@ -1,4 +1,4 @@
-[[Home:ru|Русская версия]]
+[[Home_ru|Русская версия]]
 
 == SokobanCompact ==
 
@@ -45,7 +45,7 @@ Copyright © 2008-2013 OverQuantum
 === Download ===
 
 <b>Download SokobanCompact v0.7.4784.2267 (2013.02.05):</b>
-* <a href="http://ge.tt/3SOHpcB/v/1?c">SokobanCompact_v07_4784_2267.zip on ge.tt</a>
+* <a href="https://yadi.sk/d/I0-UmsBjtgCgWA">SokobanCompact_v07_4784_2267.zip on yandex.disk</a>
 MD5 of zip-archive: 320c97a2a5b19100b575bd10e76b5066
 
 SHA1 of zip-archive: a38ee54cc4c97ac25eeec8fab229f17bd0f8948f
@@ -56,7 +56,7 @@ Changes in version 0.7:
 * Improved deadlock calculation
 * Few improvements of levelsets handling
 
-Binary releases, including previous versions, are available in <a href="https://docs.google.com/folder/d/0B8R4C9FvY8pXYTNiNmVjMWUtZjJjYS00YWU2LTk5MDItMTE0ZDk3MDdlNTUy/edit">google.docs</a> 
+Binary releases, including previous versions, are available on <a href="https://yadi.sk/d/yPqicv_yeCzo4g">yandex.disk</a> 
 
 === Bonus pack ===
 
@@ -69,7 +69,7 @@ BonusPack #1 contains additional levels and background images
 Folders from bonus pack should completely replace folders from SokobanCompact v0.7 (see readme_bonus1.txt for details)
 
 Download BonusPack1 (2013.02.07):
-* <a href="http://ge.tt/3SOHpcB/v/2?c">SokobanCompact_bonus1.zip on ge.tt</a>
+* <a href="https://yadi.sk/d/MzNw8pZCmVD-EQ">SokobanCompact_bonus1.zip on yandex.disk</a>
 MD5 of zip-archive: b941d173820913aa1497beabb4639098
 
 SHA1 of zip-archive: e1169bb73de00f644fe82126f845a7aed756fe24
