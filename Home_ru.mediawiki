@@ -46,7 +46,7 @@ Copyright © 2008-2013 OverQuantum
 === Скачать ===
 
 <b>Скачать SokobanCompact v0.7.4784.2267 (2013.02.05):</b>
-* <a href="http://ge.tt/3SOHpcB/v/1?c">SokobanCompact_v07_4784_2267.zip на ge.tt</a>
+* <a href="https://yadi.sk/d/I0-UmsBjtgCgWA">SokobanCompact_v07_4784_2267.zip на яндекс-диск</a>
 MD5 zip-архива: 320c97a2a5b19100b575bd10e76b5066
 SHA1 zip-архива: a38ee54cc4c97ac25eeec8fab229f17bd0f8948f
 
@@ -57,7 +57,7 @@ SHA1 zip-архива: a38ee54cc4c97ac25eeec8fab229f17bd0f8948f
 * Мелкие улучшения по работе с наборами уровней
 (см. также changelog.txt)
 
-<a href="https://docs.google.com/leaf?id=0B8R4C9FvY8pXYTNiNmVjMWUtZjJjYS00YWU2LTk5MDItMTE0ZDk3MDdlNTUy&amp;hl=en">Каталог в Google Docs (дистрибутивы, скриншоты, описания, changelog)</a>
+<a href="https://yadi.sk/d/yPqicv_yeCzo4g">Каталог на яндекс.диск (дистрибутивы, скриншоты, описания, changelog)</a>
 
 === Bonus pack ===
 
@@ -70,7 +70,7 @@ BonusPack #1 содержит дополнительные уровни и из�
 Каталоги из bonus pack должны полностью заменить каталоги SokobanCompact v0.7 (см. readme_bonus1.txt)
 
 Скачать BonusPack1 (2013.02.07):
-* <a href="http://ge.tt/3SOHpcB/v/2?c">SokobanCompact_bonus1.zip на ge.tt</a>
+* <a href="https://yadi.sk/d/MzNw8pZCmVD-EQ">SokobanCompact_bonus1.zip на яндекс.диск</a>
 MD5 zip-архива: b941d173820913aa1497beabb4639098
 
 SHA1 zip-архива: e1169bb73de00f644fe82126f845a7aed756fe24
